@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><title>Saud Masaud · reel version</title><link rel="icon" href="/assets/favicon.svg"><style>
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Saud Masaud · reel version</title><link rel="icon" href="assets/favicon.svg"><style>
 *{box-sizing:border-box;margin:0;padding:0}body{width:1440px;height:900px;overflow:hidden;background:#0b0c0f;font-family:"Avenir Next","Helvetica Neue",sans-serif;color:#f2f3f5;-webkit-font-smoothing:antialiased}
 #chrome{position:absolute;left:0;top:0;width:1440px;height:78px;background:#17305c;z-index:50}
 #tabs{height:38px;display:flex;align-items:center;padding:0 16px;gap:9px;font-size:13px}.dot{width:12px;height:12px;border-radius:9px}
@@ -27,7 +27,7 @@ function line(s,x,y,w){let d=document.createElement('div');d.className='ln';d.st
 // nav + hero
 add('nav',58,13,0,'<span style="color:#ff3a24">S</span> SAUD<span class="r">.</span>','font-size:24px',{c:'H',s:1.75});['Work','About','Experience','Contact'].forEach((n,i)=>add('nav',620+i*92,17,0,n,'font-size:14px;font-weight:600',{s:1.9+i*.08}));add('nav',1262,17,0,"Let's talk <span class=r>↗</span>",'font-size:14px;font-weight:600',{s:2.1});
 let W=document.createElement('div');W.id='word';secs.hero.d.append(W);[...'PORTFOLIO'].forEach(ch=>{let s=document.createElement('span');s.textContent=ch;W.append(s)});
-const PH=add('hero',405,96,650,'<img src="/assets/portrait-bw.png" style="position:absolute;left:0;top:0;width:650px"><img id="col" src="/assets/portrait-colour.png" style="position:absolute;left:0;top:0;width:650px">','height:654px',{k:'p',s:2.0,r:1.15,d:.6,z:2});
+const PH=add('hero',405,96,650,'<img src="assets/portrait-bw.png" style="position:absolute;left:0;top:0;width:650px"><img id="col" src="assets/portrait-colour.png" style="position:absolute;left:0;top:0;width:650px">','height:654px',{k:'p',s:2.0,r:1.15,d:.6,z:2});
 add('hero',60,72,250,'<span class=o>AI EVALUATION</span>\nBENCHMARKS · AGENTS','line-height:1.45',{c:'s',s:1.85});
 add('hero',1158,74,0,'<span class=r>•</span> TAKING ON EVAL PROJECTS','',{c:'s',s:2.15});
 add('hero',62,236,0,"Hi, I'm",'font:46px "Bradley Hand";font-weight:700',{s:2.25,r:.95,d:.35,z:4});add('hero',60,284,0,'SAUD<span class=o>.</span>','font-size:138px',{c:'H',s:2.05,r:.8,d:.45,z:4});

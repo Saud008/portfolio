@@ -1,5 +1,7 @@
 # Saud portfolio
 
+Live: https://saud008.github.io/portfolio/ (reel version: https://saud008.github.io/portfolio/reel.html)
+
 Run it (Node.js needed, no packages to install):
 
     npm start

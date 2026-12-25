@@ -6,7 +6,8 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 const PUBLIC = /^\/(index\.html|reel\.html|styles\.css|script\.js|assets\/[\w.-]+)$/;
 
 http.createServer((req, res) => {
-  const url = req.url.split('?')[0].replace(/(.)\/$/, '$1');
+  const url = req.url.split('?')[0];
+  if (url === '/portfolio/' || url === '/reel/') { res.writeHead(302, { Location: url.slice(0, -1) }); return res.end(); }
   const file = PAGES[url] || (PUBLIC.test(url) && url.slice(1));
   if (!file) { res.writeHead(404, { 'Content-Type': 'text/plain' }); return res.end('Not found'); }
   fs.readFile(path.join(ROOT, file), (err, data) => {
